@@ -1,4 +1,3 @@
-# cinebook
 # CineBook – Movie Ticket Booking Demo
 
 A responsive HTML, CSS and JavaScript movie-ticket booking website.
